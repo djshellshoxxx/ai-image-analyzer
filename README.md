@@ -1,5 +1,11 @@
 # ai-image-analyzer (PROVENANCE V4)
 
+<!-- CDL brand -->
+<a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="cdl-mark.svg" alt="Circuit Drift Labs" width="48" height="48"></a>
+
+[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/) · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL_BRANDING.md)
+<!-- /CDL brand -->
+
 ai-image-analyzer is a single-page browser tool. The page calls itself **PROVENANCE V4 — AI Media Forensics (Batch)**. It looks for evidence that an image or video was created or edited by generative AI.
 
 Live site: https://djshellshoxxx.github.io/ai-image-analyzer/
